@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearMeet AI</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div id="login-page" class="page">
+        <div class="auth-container">
+            <div class="auth-sidebar">
+                <a href="index.html" class="auth-logo nav-link">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">ClearMeet</span>
+                </a>
+                <div class="auth-sidebar-content">
+                    <h2>Vítejte zpět!</h2>
+                    <p>Přihlaste se a pokračujte v efektivní správě vašich schůzek s pomocí AI.</p>
+                    <div class="auth-features">
+                        <div class="auth-feature-item">
+                            <span class="auth-feature-icon">✓</span>
+                            <span>Automatické přepisy</span>
+                        </div>
+                        <div class="auth-feature-item">
+                            <span class="auth-feature-icon">✓</span>
+                            <span>AI shrnutí</span>
+                        </div>
+                        <div class="auth-feature-item">
+                            <span class="auth-feature-icon">✓</span>
+                            <span>Správa úkolů</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-main">
+                <div class="auth-box" id="login-form">
+                    <h1>Přihlášení</h1>
+                    <p class="auth-subtitle">Zadejte své přihlašovací údaje</p>
+
+                    <form class="auth-form">
+                        <div class="form-group">
+                            <label for="login-email">E-mailová adresa</label>
+                            <input type="email" id="login-email" name="email" placeholder="vas@email.cz" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="login-password">Heslo</label>
+                            <input type="password" id="login-password" name="password" placeholder="••••••••" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="remember">
+                                <span>Zapamatovat si mě</span>
+                            </label>
+                            <a href="#">Zapomněli jste heslo?</a>
+                        </div>
+
+                        <a href="app.html" class="btn btn-primary btn-block auth-submit">Přihlásit se</a>
+                    </form>
+
+                    <p class="auth-footer">
+                        Nemáte účet? <a href="#">Zaregistrovat se</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

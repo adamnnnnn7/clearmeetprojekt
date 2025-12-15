@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearMeet AI</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <div id="app-page" class="page">
+        <div class="app-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo">
+                        <span class="logo-icon">🤖</span>
+                        <span class="logo-text">ClearMeet</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <a href="#" class="sidebar-link active">
+                        <span class="sidebar-icon">📊</span>
+                        <span>Přehled</span>
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span class="sidebar-icon">🎥</span>
+                        <span>Schůzky</span>
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span class="sidebar-icon">✅</span>
+                        <span>Úkoly</span>
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span class="sidebar-icon">👥</span>
+                        <span>Tým</span>
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span class="sidebar-icon">🔍</span>
+                        <span>Vyhledávání</span>
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span class="sidebar-icon">⚙️</span>
+                        <span>Nastavení</span>
+                    </a>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="user-profile">
+                        <div class="user-avatar">JN</div>
+                        <div class="user-info">
+                            <div class="user-name">Jan Novák</div>
+                            <div class="user-email">jan@clearmeet.ai</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="app-main">
+                <header class="app-header">
+                    <div class="app-header-left">
+                        <h1>Přehled</h1>
+                    </div>
+                    <div class="app-header-right">
+                        <button class="btn btn-primary">
+                            <span>+ Nová schůzka</span>
+                        </button>
+                    </div>
+                </header>
+
+                <div class="app-content">
+                    <div class="stats-grid">
+                        <article class="stat-card">
+                            <div class="stat-icon">🎥</div>
+                            <div class="stat-content">
+                                <div class="stat-value">19</div>
+                                <div class="stat-label">Schůzky tento měsíc</div>
+                            </div>
+                        </article>
+                        <article class="stat-card">
+                            <div class="stat-icon">⏱️</div>
+                            <div class="stat-content">
+                                <div class="stat-value">18.5h</div>
+                                <div class="stat-label">Čas strávený u schůzek</div>
+                            </div>
+                        </article>
+                        <article class="stat-card">
+                            <div class="stat-icon">✅</div>
+                            <div class="stat-content">
+                                <div class="stat-value">42</div>
+                                <div class="stat-label">Aktivních úkolů</div>
+                            </div>
+                        </article>
+                        <article class="stat-card">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-content">
+                                <div class="stat-value">12</div>
+                                <div class="stat-label">Členů týmu</div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="content-grid">
+                        <section class="content-section">
+                            <div class="section-header">
+                                <h2>Nadcházející schůzky</h2>
+                                <a href="#" class="section-link">Zobrazit vše</a>
+                            </div>
+                            <div class="meetings-list">
+                                <article class="meeting-card">
+                                    <div class="meeting-card-header">
+                                        <div class="meeting-time">
+                                            <div class="meeting-date">Dnes</div>
+                                            <div class="meeting-hour">14:00 - 15:00</div>
+                                        </div>
+                                        <span class="meeting-badge upcoming">Za chvíli</span>
+                                    </div>
+                                    <h3 class="meeting-title">Týmový standup</h3>
+                                    <p class="meeting-description">Denní synchronizace týmu a update projektů</p>
+                                    <div class="meeting-participants">
+                                        <div class="participant-avatars">
+                                            <div class="participant-avatar">JN</div>
+                                            <div class="participant-avatar">PV</div>
+                                            <div class="participant-avatar">MK</div>
+                                            <div class="participant-count">+5</div>
+                                        </div>
+                                        <button class="btn btn-small btn-secondary">Detail</button>
+                                    </div>
+                                </article>
+
+                                <article class="meeting-card">
+                                    <div class="meeting-card-header">
+                                        <div class="meeting-time">
+                                            <div class="meeting-date">Zítra</div>
+                                            <div class="meeting-hour">10:00 - 11:30</div>
+                                        </div>
+                                        <span class="meeting-badge scheduled">Naplánováno</span>
+                                    </div>
+                                    <h3 class="meeting-title">Strategické plánování Q1</h3>
+                                    <p class="meeting-description">Příprava strategie a cílů pro první čtvrtletí</p>
+                                    <div class="meeting-participants">
+                                        <div class="participant-avatars">
+                                            <div class="participant-avatar">JN</div>
+                                            <div class="participant-avatar">AD</div>
+                                            <div class="participant-avatar">LH</div>
+                                        </div>
+                                        <button class="btn btn-small btn-secondary">Detail</button>
+                                    </div>
+                                </article>
+                            </div>
+                        </section>
+
+                        <section class="content-section">
+                            <div class="section-header">
+                                <h2>Moje úkoly</h2>
+                                <a href="#" class="section-link">Zobrazit vše</a>
+                            </div>
+                            <div class="tasks-list">
+                                <article class="task-item">
+                                    <label class="task-checkbox">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-content">
+                                        <h4 class="task-title">Připravit prezentaci pro klienta</h4>
+                                        <div class="task-meta">
+                                            <span class="task-meeting">Ze schůzky: Klientský meeting</span>
+                                            <span class="task-priority high">Vysoká priorita</span>
+                                        </div>
+                                    </div>
+                                    <div class="task-due">Do pátku</div>
+                                </article>
+
+                                <article class="task-item">
+                                    <label class="task-checkbox">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-content">
+                                        <h4 class="task-title">Review návrhu nové funkce</h4>
+                                        <div class="task-meta">
+                                            <span class="task-meeting">Ze schůzky: Product review</span>
+                                            <span class="task-priority medium">Střední priorita</span>
+                                        </div>
+                                    </div>
+                                    <div class="task-due">Do středy</div>
+                                </article>
+
+                                <article class="task-item">
+                                    <label class="task-checkbox">
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </label>
+                                    <div class="task-content">
+                                        <h4 class="task-title">Aktualizovat dokumentaci API</h4>
+                                        <div class="task-meta">
+                                            <span class="task-meeting">Ze schůzky: Ranní standup</span>
+                                            <span class="task-priority low">Nízká priorita</span>
+                                        </div>
+                                    </div>
+                                    <div class="task-due">Příští týden</div>
+                                </article>
+                            </div>
+                        </section>
+                    </div>
+
+                    <section class="content-section full-width">
+                        <div class="section-header">
+                            <h2>Členové týmu</h2>
+                            <a href="#" class="section-link">Spravovat tým</a>
+                        </div>
+                        <div class="team-grid">
+                            <article class="team-card">
+                                <div class="team-avatar large">JN</div>
+                                <h3 class="team-name">Jan Novák</h3>
+                                <p class="team-role">Product Manager</p>
+                                <div class="team-stats">
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">18</span>
+                                        <span class="team-stat-label">Schůzky</span>
+                                    </div>
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">24</span>
+                                        <span class="team-stat-label">Úkoly</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="team-card">
+                                <div class="team-avatar large">PV</div>
+                                <h3 class="team-name">Petra Veselá</h3>
+                                <p class="team-role">UX Designerka</p>
+                                <div class="team-stats">
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">15</span>
+                                        <span class="team-stat-label">Schůzky</span>
+                                    </div>
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">19</span>
+                                        <span class="team-stat-label">Úkoly</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="team-card">
+                                <div class="team-avatar large">MK</div>
+                                <h3 class="team-name">Martin Král</h3>
+                                <p class="team-role">Frontend Developer</p>
+                                <div class="team-stats">
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">22</span>
+                                        <span class="team-stat-label">Schůzky</span>
+                                    </div>
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">31</span>
+                                        <span class="team-stat-label">Úkoly</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="team-card">
+                                <div class="team-avatar large">AD</div>
+                                <h3 class="team-name">Anna Dvořáková</h3>
+                                <p class="team-role">Backend Developerka</p>
+                                <div class="team-stats">
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">20</span>
+                                        <span class="team-stat-label">Schůzky</span>
+                                    </div>
+                                    <div class="team-stat">
+                                        <span class="team-stat-value">28</span>
+                                        <span class="team-stat-label">Úkoly</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
